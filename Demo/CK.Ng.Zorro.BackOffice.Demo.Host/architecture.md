@@ -28,6 +28,7 @@ The types of the packages of the App project (discovered from its folder).
 | CK.SqlServer.Setup.Model | SqlServer |
 | CK.TS.Angular | NgApp |
 | CK.TS.AspNet.Clients | Hosting, StaticFiles |
+| CK.TypeScript | TypeScript |
 
 ## The aspects
 
@@ -60,16 +61,14 @@ Package: `CK.AppIdentity.PartyClient`
 
 ## The client 'App' of '$Host'
 
-### Client feature `NgApp`
+### Client feature `TypeScript`
 
-Package: `CK.TS.Angular`
+Package: `CK.TypeScript`
 
 Build time:
 
 | Key | Value |
 |---|---|
-| RequestPath | `/` |
-| DevServerPort | `4201` |
 | TargetProjectPath | *(none)* *(default)* |
 | DefaultTypeScriptVersion | *(none)* *(default)* |
 | IntegrationMode | `Inline` |
@@ -82,6 +81,19 @@ Build time:
 | TypeFilterName | *(none)* *(default)* |
 | Barrels | *(none)* *(default)* |
 | Types | *(none)* *(default)* |
+| ProjectPath | *(none)* *(default)* |
+| Facts | `{}` *(default)* |
+
+### Client feature `NgApp`
+
+Package: `CK.TS.Angular`
+
+Build time:
+
+| Key | Value |
+|---|---|
+| RequestPath | `/` |
+| DevServerPort | `4201` |
 
 ### Client feature `Hosting`
 
