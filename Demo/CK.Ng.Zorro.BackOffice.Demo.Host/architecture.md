@@ -50,6 +50,8 @@ Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 
 Package: `CK.AppIdentity.AuthCenter.Local`
 
+Options: `Password`
+
 ### Feature `HttpEndpoint`
 
 Package: `CK.AppIdentity.HttpEndpoint`
