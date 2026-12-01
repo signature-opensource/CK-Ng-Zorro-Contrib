@@ -25,16 +25,15 @@ The types of the packages of the App project (discovered from its folder).
 | CK.AppIdentity.KeyManagement | KeyManagement |
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
-| CK.SqlServer.Setup.Model | SqlServer |
 | CK.TS.Angular | NgApp |
 | CK.TS.AspNet.Clients | Hosting, StaticFiles |
 | CK.TypeScript | TypeScript |
 
-## The aspects
+## The real objects
 
-### AppContext aspect `SqlServer`
+### Real object `SqlServer`
 
-Package: `CK.SqlServer.Setup.Model`
+Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 
 | Key | Value |
 |---|---|
