@@ -25,6 +25,8 @@ The types of the packages of the App project (discovered from its folder).
 | CK.AppIdentity.KeyManagement | KeyManagement |
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
+| CK.Cris.Executor | CrisExecutionHost |
+| CK.SqlServer.Setup.Model | SqlServer |
 | CK.TS.Angular | NgApp |
 | CK.TS.AspNet.Clients | Hosting, StaticFiles |
 | CK.TypeScript | TypeScript |
@@ -41,6 +43,16 @@ Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 | Databases | *(contains secrets)* *(default)* |
 | GlobalResolution | `false` *(default)* |
 | IgnoreMissingDependencyIsError | `false` *(default)* |
+
+## The singletons
+
+### Singleton `CrisExecutionHost`
+
+Package: `CK.Cris.Executor`, type: `CK.Cris.CrisExecutionHostConfiguration`
+
+| Key | Value |
+|---|---|
+| ParallelRunnerCount | `1` *(default)* |
 
 ## The party '$Host'
 
@@ -99,3 +111,9 @@ Build time:
 ### Client feature `Hosting`
 
 Package: `CK.TS.AspNet.Clients`
+
+## The other root keys
+
+The App owns none of them (no configurable type, no structural key): they are the sections that its host reads.
+
+`AllowedHosts`, `CK-Monitoring`
