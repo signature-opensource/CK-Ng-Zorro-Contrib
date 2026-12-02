@@ -1,24 +1,25 @@
 {
   // The configuration of the builder: its App "CK.Ng.Zorro.BackOffice.Demo" (named after the builder) is the CK.Ng.Zorro.BackOffice.Demo.App project (its code) and the CK.Ng.Zorro.BackOffice.Demo.Host project,
-  // whose appsettings.json is generated from the "App" section below (without its compile time keys; the keys of its
-  // party go in the "CK-AppIdentity" section).
+  // whose appsettings.json is generated from the "App" section below (without its compile time keys; its party is its
+  // "AppIdentity" section).
   // The configurable real objects of the AppContext are its root keys, by their name: its database ("SqlServer", set up by the build); its section is
   // projected at the same root key in the host's appsettings.json ("SqlServer").
   "SqlServer": { "DefaultDatabaseConnectionString": "Server=.;Database=NgZorroBackOfficeDemo_LOCAL;Integrated Security=True;TrustServerCertificate=true" },
   "App": {
     "AllowedHosts": "*",
-    "FullName": "Demo/$Host",
-    // This application is its own AuthCenter, and a web server: its "HttpEndpoint" feature
-    // (CK.AppIdentity.HttpEndpoint) starts the web application of each endpoint.
-    "Local": {
-        // The options of the AuthCenter are opt-in: the password login.
-        "AuthCenter": { "Password": true },
-        // Its endpoint: the client application and its "/.cris" endpoints share this origin (no CORS).
-        "HttpEndpoint": { "Urls": "http://localhost:5001" },
-        // The client application served by the host at "/" (CK.Ng.Zorro.BackOffice.Demo.Host/Clients/App).
-        "PartyClient": { "App": { "TypeScript": { "IntegrationMode": "Inline", "ActiveCultures": "fr" }, "NgApp": { "RequestPath": "/", "DevServerPort": 4201 }, "Hosting": true } }
+    "AppIdentity": {
+      "FullName": "Demo/$Host",
+      // This application is its own AuthCenter, and a web server: its "HttpEndpoint" feature
+      // (CK.AppIdentity.HttpEndpoint) starts the web application of each endpoint.
+      "Local": {
+          // The options of the AuthCenter are opt-in: the password login.
+          "AuthCenter": { "Password": true },
+          // Its endpoint: the client application and its "/.cris" endpoints share this origin (no CORS).
+          "HttpEndpoint": { "Urls": "http://localhost:5001" },
+          // The client application served by the host at "/" (CK.Ng.Zorro.BackOffice.Demo.Host/Clients/App).
+          "PartyClient": { "App": { "TypeScript": { "IntegrationMode": "Inline", "ActiveCultures": "fr" }, "NgApp": { "RequestPath": "/", "DevServerPort": 4201 }, "Hosting": true } }
+      }
     },
-    "Parties": [],
     "CK-Monitoring": {
         "LogPath": "Logs",
         "HandleDotNetLogs": false,
