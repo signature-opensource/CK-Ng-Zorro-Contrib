@@ -20,6 +20,7 @@ The types of the packages of the App project (discovered from its folder).
 | CK.AppIdentity.AuthCenter.Local | AuthCenter |
 | CK.AppIdentity.AuthCenter.Password | Password |
 | CK.AppIdentity.AuthCenter.Remote | AuthCenterRemote |
+| CK.AppIdentity.Configuration | AppIdentity |
 | CK.AppIdentity.Cris | CrisChannel |
 | CK.AppIdentity.HttpEndpoint | ForwardedHeaders, HttpEndpoint |
 | CK.AppIdentity.KeyManagement | KeyManagement |
@@ -45,6 +46,23 @@ Package: `CK.SqlServer.Setup.Model`, type: `CK.Setup.SqlServerConfiguration`
 | IgnoreMissingDependencyIsError | `false` *(default)* |
 
 ## The singletons
+
+### Singleton `AppIdentity`
+
+Package: `CK.AppIdentity.Configuration`, type: `CK.AppIdentity.AppIdentityConfiguration`
+
+| Key | Value |
+|---|---|
+| FullName | `Demo/$Host` |
+| DomainName | *(none)* *(default)* |
+| PartyName | *(none)* *(default)* |
+| EnvironmentName | *(none)* *(default)* |
+| Local | `{"PublicUrl":null,"DefaultAssembly":null,"Assemblies":null,"Features":{"AuthCenter":{"Key":"AuthCenter","Path":"ckonf:App:AppIdentity:Local:AuthCenter","Value":null},"HttpEndpoint":{"Key":"HttpEndpoint","Path":"ckonf:App:AppIdentity:Local:HttpEndpoint","Value":null},"PartyClient":{"Key":"PartyClient","Path":"ckonf:App:AppIdentity:Local:PartyClient","Value":null}}}` |
+| Remotes | `{}` *(default)* |
+| Tenants | `{}` *(default)* |
+| StoreRootPath | *(none)* *(default)* |
+| TrashBinRetention | `7.00:00:00` *(default)* |
+| StrictConfigurationMode | *(none)* *(default)* |
 
 ### Singleton `CrisExecutionHost`
 
