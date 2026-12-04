@@ -3,6 +3,6 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.Ng.Zorro" Version="3.0.2-0.uc" />
+    <PackageReference Include="CK.Ng.Zorro" Version="4.0.0-0.uc" />
   </ItemGroup>
 </Project>
