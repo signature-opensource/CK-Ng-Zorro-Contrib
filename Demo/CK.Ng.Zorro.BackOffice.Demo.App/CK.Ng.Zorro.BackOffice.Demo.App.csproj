@@ -18,7 +18,7 @@
     <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.0-0.uc.4.ci.148" />
     <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.4.ci.148" />
     <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.0-0.uc.4.ci.153" />
-    <PackageReference Include="CK.Cris.TypeScript" Version="3.0.0-0.uc.4.ci.257" />
+    <PackageReference Include="CK.Cris.TypeScript" Version="3.0.0" />
     <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="3.0.0-0.uc.4.ci.257" />
     <PackageReference Include="CK.TS.Angular" Version="3.0.1-0.uc.4.ci.173" />
     <!-- Serves the client application: its dev server in Development, its "dist" otherwise. -->
