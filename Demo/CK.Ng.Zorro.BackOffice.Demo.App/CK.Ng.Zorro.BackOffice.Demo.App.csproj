@@ -6,23 +6,23 @@
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.AppIdentity" Version="4.0.0-0.uc-linux.0.ci.33" />
-    <PackageReference Include="CK.AspNet" Version="25.0.0-0.uc-linux.0.ci.158" />
+    <PackageReference Include="CK.AppIdentity" Version="4.0.0-0.uc.7.ci.34" />
+    <PackageReference Include="CK.AspNet" Version="25.0.0-0.uc.7.ci.159" />
     <!-- The "HttpEndpoint" feature: the web server of this party (Local:HttpEndpoint). -->
-    <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.0-0.uc-linux.0.ci.158" />
+    <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.0-0.uc.7.ci.159" />
     <!-- This application is its own AuthCenter (with its HTTP front). -->
-    <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.0-0.uc-linux.0.ci.169" />
+    <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.0-0.uc.7.ci.170" />
     <!-- The "Password" option: the "Basic" scheme family (its provider is CK.DB.User.UserPassword). -->
-    <PackageReference Include="CK.AppIdentity.AuthCenter.Password" Version="4.0.0-0.uc-linux.0.ci.169" />
-    <PackageReference Include="CK.Cris.AspNet.Authentication" Version="4.0.0-0.uc-linux.0.ci.20" />
-    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.0-0.uc-linux.0.ci.15" />
-    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc-linux.0.ci.15" />
-    <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.0-0.uc-linux.0.ci.15" />
-    <PackageReference Include="CK.Cris.TypeScript" Version="4.0.0-0.uc-linux.0.ci.20" />
-    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="4.0.0-0.uc-linux.0.ci.20" />
-    <PackageReference Include="CK.TS.Angular" Version="4.0.0-0.uc-linux.0.ci.20" />
+    <PackageReference Include="CK.AppIdentity.AuthCenter.Password" Version="4.0.0-0.uc.7.ci.170" />
+    <PackageReference Include="CK.Cris.AspNet.Authentication" Version="4.0.0-0.uc.2.ci.21" />
+    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.0-0.uc.7.ci.16" />
+    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.7.ci.16" />
+    <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.0-0.uc.7.ci.16" />
+    <PackageReference Include="CK.Cris.TypeScript" Version="4.0.0-0.uc.2.ci.21" />
+    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="4.0.0-0.uc.2.ci.21" />
+    <PackageReference Include="CK.TS.Angular" Version="4.0.0-0.uc.2.ci.21" />
     <!-- Serves the client application: its dev server in Development, its "dist" otherwise. -->
-    <PackageReference Include="CK.TS.AspNet.Clients" Version="4.0.0-0.uc-linux.0.ci.18" />
+    <PackageReference Include="CK.TS.AspNet.Clients" Version="4.0.0-0.uc.2.ci.19" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\CK.Ng.Zorro.BackOffice\CK.Ng.Zorro.BackOffice.csproj" />
