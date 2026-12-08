@@ -129,6 +129,63 @@ Build time:
 
 Package: `CK.TS.AspNet.Clients`
 
+## The Cris commands
+
+### The commands
+
+| Command | Exposure | Handler | Route |
+|---|---|---|---|
+| `CK.AppIdentity.Cris.IGetAcceptingRemotesQCommand` | Internal | `CK.AppIdentity.Cris.AcceptingRemotesHandler.Handle` | `/.cris` |
+| `CK.AppIdentity.Cris.IGetKeyEventsQCommand` | Internal | `CK.AppIdentity.Cris.KeyEventsHandler.Handle` | `/.cris` |
+| `CK.AppIdentity.Cris.IPartyRoutedCommand` | Internal | *not handled* | `/.cris` |
+| `CK.Cris.AmbientValues.IAmbientValuesCollectCommand` | Public | `CK.Cris.AmbientValues.AmbientValuesService.GetValues` | `/.cris` |
+| `CK.IO.Actor.IAddMemberToGroupCommand` | Public | `CK.DB.Actor.GroupTable.AddMemberAsync` | `/.cris` |
+| `CK.IO.Actor.ICheckUserNameAvailabilityCommand` | Public | `CK.DB.Actor.UserTable.CheckUserNameAvailabilityAsync` | `/.cris` |
+| `CK.IO.Actor.IClearMemberGroupsCommand` | Public | `CK.DB.Actor.UserTable.RemoveFromAllGroupsAsync` | `/.cris` |
+| `CK.IO.Actor.ICreateGroupCommand` | Public | `CK.DB.Actor.GroupTable.CreateGroupAsync` | `/.cris` |
+| `CK.IO.Actor.ICreateUserCommand` | Public | `CK.DB.Actor.UserTable.CreateUserAsync` | `/.cris` |
+| `CK.IO.Actor.IDestroyGroupCommand` | Public | `CK.DB.Actor.GroupTable.DestroyGroupAsync` | `/.cris` |
+| `CK.IO.Actor.IDestroyUserCommand` | Public | `CK.DB.Actor.UserTable.DestroyUserAsync` | `/.cris` |
+| `CK.IO.Actor.IGetUserProfileQCommand` | Public | `CK.DB.Actor.UserTable.ReadUserProfileAsync` | `/.cris` |
+| `CK.IO.Actor.IRemoveAllMembersFromGroupCommand` | Public | `CK.DB.Actor.GroupTable.RemoveAllMembersAsync` | `/.cris` |
+| `CK.IO.Actor.IRemoveMemberFromGroupCommand` | Public | `CK.DB.Actor.GroupTable.RemoveMemberAsync` | `/.cris` |
+| `CK.IO.Actor.ISetUserNameCommand` | Public | `CK.DB.Actor.UserTable.UserNameSetAsync` | `/.cris` |
+| `CK.IO.AuthCenter.IGetRemoteEncryptionKeyQCommand` | Internal | `CK.AppIdentity.AuthCenter.PartyEncryptionKeyDirectoryHandler.HandleAsync` | `/.cris` |
+| `CK.IO.AuthCenter.IGetSystemListQCommand` | Internal | `CK.AppIdentity.AuthCenter.RevokePartyHandler.Handle` | `/.cris` |
+| `CK.IO.AuthCenter.IReadmitPartyNameCommand` | Public | `CK.AppIdentity.AuthCenter.RevokePartyHandler.HandleAsync` | `/.cris` |
+| `CK.IO.AuthCenter.IRevokePartyCommand` | Public | `CK.AppIdentity.AuthCenter.RevokePartyHandler.HandleAsync` | `/.cris` |
+| `CK.IO.AuthCenter.ISystemListCommand` | Internal | `CK.AppIdentity.AuthCenter.SystemListHandler.HandleAsync` | `/.cris` |
+| `CK.IO.AuthCenter.IVerifyCallerProofCommand` | Internal | `CK.AppIdentity.AuthCenter.VerifyCallerProofHandler.HandleAsync` | `/.cris` |
+| `CK.IO.AuthCenter.IVerifyRoutedProofQCommand` | Internal | `CK.AppIdentity.AuthCenter.VerifyRoutedProofHandler.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.Basic.IBasicLoginCommand` | Public | `CK.Auth.BasicLoginHandler.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IClearImpersonationCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IClearImpersonationOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.ICompleteRemoteLoginOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.IGetLoginSchemesQCommand` | Public | `CK.AppIdentity.AuthCenter.AuthCenterCommandHandlers.Handle` | `/.cris` |
+| `CK.IO.Authentication.IImpersonateCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IImpersonateOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.ILogoutSessionCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.ILogoutSessionOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.IOpenSessionOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.IRefreshSessionCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IRefreshSessionOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Authentication.IRemoteLoginCallbackCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IStartLoginCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IStartRemoteLoginOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
+| `CK.IO.Globalization.Commands.IGetAllCulturesQCommand` | Public | `CK.DB.Globalization.CultureTable.GetAllCulturesAsync` | `/.cris` |
+| `CK.IO.Globalization.Commands.IGetCultureHierarchyQCommand` | Public | `CK.DB.Globalization.CultureTable.GetCultureHierarchyAsync` | `/.cris` |
+| `CK.IO.Globalization.Commands.IGetCultureQCommand` | Public | `CK.DB.Globalization.CultureTable.GetCultureAsync` | `/.cris` |
+| `CK.IO.User.NamedUser.ISetUserNamesCommand` | Public | `CK.DB.User.NamedUser.NamedUserTable.SetNamesAsync` | `/.cris` |
+| `CK.IO.User.PreferredCulture.ISetUserExtendedCultureCommand` | Public | `CK.DB.User.PreferredCulture.Package.SetExtendedCultureAsync` | `/.cris` |
+| `CK.IO.User.UserPassword.IAddPasswordCommand` | Public | `CK.DB.User.UserPassword.Package.HandleAddPasswordAsync` | `/.cris` |
+| `CK.IO.User.UserPassword.ICreateOrUpdatePasswordCommand` | Public | `CK.DB.User.UserPassword.Package.HandleCreateOrUpdatePasswordAsync` | `/.cris` |
+| `CK.IO.User.UserPassword.IRemovePasswordCommand` | Public | `CK.DB.User.UserPassword.Package.HandleRemovePasswordAsync` | `/.cris` |
+| `CK.IO.User.UserPassword.ISetPasswordCommand` | Public | `CK.DB.User.UserPassword.Package.HandleSetPasswordCommandAsync` | `/.cris` |
+
+### The events
+
+*(none)*
+
 ## The other root keys
 
 The App owns none of them (no configurable type, no structural key): they are the sections that its host reads.
