@@ -1,4 +1,4 @@
-<!-- Generated from CK.Ng.Zorro.BackOffice.Demo.Builder/ckonf.json: do not edit. -->
+<!-- Generated from CK.Ng.Zorro.BackOffice.Demo.Builder/ckonf.jsonc: do not edit. -->
 # The App 'CK.Ng.Zorro.BackOffice.$Demo'
 
 Its run time configuration is `appsettings.json`; this document describes it from its content and its compile time choices.
