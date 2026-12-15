@@ -11,13 +11,13 @@
     <!-- The "HttpEndpoint" feature: the web server of this party (Local:HttpEndpoint). -->
     <PackageReference Include="CK.AppIdentity.HttpEndpoint" Version="25.0.1-0.configurator.0.ci.8" />
     <!-- This application is its own AuthCenter (with its HTTP front). -->
-    <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.1-0.configurator.0.ci.9" />
+    <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.1-0.configurator.0.ci.10" />
     <!-- The "Password" option: the "Basic" scheme family (its provider is CK.DB.User.UserPassword). -->
-    <PackageReference Include="CK.AppIdentity.AuthCenter.Password" Version="4.0.1-0.configurator.0.ci.9" />
+    <PackageReference Include="CK.AppIdentity.AuthCenter.Password" Version="4.0.1-0.configurator.0.ci.10" />
     <PackageReference Include="CK.Cris.AspNet.Authentication" Version="4.0.1-0.configurator.0.ci.7" />
-    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.1-0.configurator.0.ci.6" />
+    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.1-0.configurator.0.ci.7" />
     <PackageReference Include="CK.Cris.TypeScript" Version="4.0.1-0.configurator.0.ci.7" />
     <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="4.0.1-0.configurator.0.ci.7" />
     <PackageReference Include="CK.TS.Angular" Version="4.0.1-0.configurator.0.ci.8" />
