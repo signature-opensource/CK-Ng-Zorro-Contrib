@@ -1060,5 +1060,25 @@
       }
     ],
     "Events": []
+  },
+  "CrisClients": {
+    "Clients": [
+      {
+        "Name": "App",
+        "Frontier": "{ \"Types\": [\"*, CK.IO.Authentication\", \"*, CK.IO.Authentication.Basic\"], \"ExcludedTypes\": [\"CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication\"] }",
+        "Filter": "Client:App",
+        "Commands": [
+          "CK.Cris.AmbientValues.IAmbientValuesCollectCommand",
+          "CK.IO.Authentication.Basic.IBasicLoginCommand",
+          "CK.IO.Authentication.IClearImpersonationCommand",
+          "CK.IO.Authentication.IGetLoginSchemesQCommand",
+          "CK.IO.Authentication.IImpersonateCommand",
+          "CK.IO.Authentication.ILogoutSessionCommand",
+          "CK.IO.Authentication.IRefreshSessionCommand",
+          "CK.IO.Authentication.IRemoteLoginCallbackCommand",
+          "CK.IO.Authentication.IStartLoginCommand"
+        ]
+      }
+    ]
   }
 }

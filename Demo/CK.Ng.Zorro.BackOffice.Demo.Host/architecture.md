@@ -26,6 +26,7 @@ The types of the Model packages that the App project references (its heads and w
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
 | CK.Cris | Cris |
+| CK.Cris.AspNet | Cris |
 | CK.Cris.Executor | CrisExecutionHost |
 | CK.SqlServer.Setup.Model | SqlServer |
 | CK.TS.Angular | NgApp |
@@ -117,7 +118,6 @@ Build time:
 | EnableTSProjectReferences | *(none)* *(default)* |
 | DefaultCulture | *(none)* *(default)* |
 | ActiveCultures | `fr` |
-| TypeFilterName | *(none)* *(default)* |
 | Barrels | *(none)* *(default)* |
 | LibraryVersions | *(none)* *(default)* |
 | IgnoreVersionsBound | *(none)* *(default)* |
@@ -140,6 +140,16 @@ Build time:
 ### Client feature `Hosting`
 
 Package: `CK.TS.AspNet.Clients`
+
+### Client feature `Cris`
+
+Package: `CK.Cris.AspNet`
+
+Build time:
+
+| Key | Value |
+|---|---|
+| Frontier | `{"Key":"Frontier","Path":"ckonf:App:AppIdentity:Local:PartyClient:App:Cris:Frontier","Value":null,"HasChildren":true}` |
 
 ## The Cris commands
 
@@ -197,6 +207,12 @@ Package: `CK.TS.AspNet.Clients`
 ### The events
 
 *(none)*
+
+## The Cris clients
+
+| Client | Frontier | Filter | Commands |
+|---|---|---|---|
+| `App` | `{ "Types": ["*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic"], "ExcludedTypes": ["CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication"] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IRemoteLoginCallbackCommand`, `CK.IO.Authentication.IStartLoginCommand` |
 
 ## The other root keys
 
