@@ -1065,7 +1065,7 @@
     "Clients": [
       {
         "Name": "App",
-        "Frontier": "{ \"Types\": [\"*, CK.IO.Authentication\", \"*, CK.IO.Authentication.Basic\"], \"ExcludedTypes\": [\"CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication\"] }",
+        "Frontier": "{ \"Types\": [ \"*, CK.IO.Authentication\", \"*, CK.IO.Authentication.Basic\" ], \"ExcludedTypes\": [ \"CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication\" ] }",
         "Filter": "Client:App",
         "Commands": [
           "CK.Cris.AmbientValues.IAmbientValuesCollectCommand",

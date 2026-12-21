@@ -71,7 +71,7 @@ Package: `CK.Cris`, type: `CK.Cris.CrisConfiguration`
 
 | Key | Value |
 |---|---|
-| Frontiers | *(none)* *(default)* |
+| Frontiers | `{}` *(default)* |
 
 ### Singleton `CrisExecutionHost`
 
@@ -212,7 +212,7 @@ Build time:
 
 | Client | Frontier | Filter | Commands |
 |---|---|---|---|
-| `App` | `{ "Types": ["*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic"], "ExcludedTypes": ["CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication"] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IRemoteLoginCallbackCommand`, `CK.IO.Authentication.IStartLoginCommand` |
+| `App` | `{ "Types": [ "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic" ], "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IRemoteLoginCallbackCommand`, `CK.IO.Authentication.IStartLoginCommand` |
 
 ## The other root keys
 
