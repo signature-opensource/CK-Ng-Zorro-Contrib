@@ -1,9 +1,10 @@
 using CK.Core;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Zorro.BackOffice;
 
-[TypeScriptPackage]
+[NgPackage]
 public class ZorroBackOfficePackage : TypeScriptPackage
 {
 }

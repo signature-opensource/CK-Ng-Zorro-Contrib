@@ -1,9 +1,10 @@
 using CK.Core;
 using CK.TypeScript;
+using CK.TS.Angular;
 
 namespace CK.Ng.Zorro.BackOffice.Demo.App;
 
-[TypeScriptPackage]
+[NgPackage]
 [Requires<ZorroBackOfficePackage>]
 [Requires<BlockquoteComponent>]
 [Requires<GenericFormComponent>]
