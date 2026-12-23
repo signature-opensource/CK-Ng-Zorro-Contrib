@@ -26,8 +26,8 @@ The types of the Model packages that the App project references (its heads and w
 | CK.AppIdentity.PartyClient | PartyClient |
 | CK.AppIdentity.TransportLayer | Transport |
 | CK.Cris | Cris |
-| CK.Cris.AspNet | Cris |
 | CK.Cris.Executor | CrisExecutionHost |
+| CK.Cris.PartyClient | Cris |
 | CK.SqlServer.Setup.Model | SqlServer |
 | CK.TS.Angular | NgApp |
 | CK.TS.AspNet.Clients | Hosting, StaticFiles |
@@ -142,7 +142,7 @@ Package: `CK.TS.AspNet.Clients`
 
 ### Client feature `Cris`
 
-Package: `CK.Cris.AspNet`
+Package: `CK.Cris.PartyClient`
 
 Build time:
 
