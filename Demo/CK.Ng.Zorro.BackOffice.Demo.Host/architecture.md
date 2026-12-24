@@ -148,7 +148,7 @@ Build time:
 
 | Key | Value |
 |---|---|
-| Frontier | `{"Types":["*, CK.IO.Authentication","*, CK.IO.Authentication.Basic"],"ExcludedTypes":["CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication"]}` |
+| Frontier | `{"Types":["*, CK.IO.Authentication","*, CK.IO.Authentication.Basic"],"ExcludedTypes":[]}` |
 
 ## The Cris commands
 
@@ -190,7 +190,7 @@ Build time:
 | `CK.IO.Authentication.IOpenSessionOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
 | `CK.IO.Authentication.IRefreshSessionCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
 | `CK.IO.Authentication.IRefreshSessionOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
-| `CK.IO.Authentication.IRemoteLoginCallbackCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
+| `CK.IO.Authentication.IRemoteLoginCallbackCommand` | Internal | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
 | `CK.IO.Authentication.IStartLoginCommand` | Public | `CK.Auth.AuthenticationSessionHandlers.HandleAsync` | `/.cris/auth` |
 | `CK.IO.Authentication.IStartRemoteLoginOperationCommand` | Internal | `CK.AppIdentity.AuthCenter.AuthCenterOperationHandlers.HandleAsync` | `/.cris` |
 | `CK.IO.Globalization.Commands.IGetAllCulturesQCommand` | Public | `CK.DB.Globalization.CultureTable.GetAllCulturesAsync` | `/.cris` |
@@ -211,7 +211,7 @@ Build time:
 
 | Client | Frontier | Filter | Commands |
 |---|---|---|---|
-| `App` | `{ "Types": [ "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic" ], "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IRemoteLoginCallbackCommand`, `CK.IO.Authentication.IStartLoginCommand` |
+| `App` | `{ "Types": [ "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic" ] }` | `Client:App` | `CK.Cris.AmbientValues.IAmbientValuesCollectCommand`, `CK.IO.Authentication.Basic.IBasicLoginCommand`, `CK.IO.Authentication.IClearImpersonationCommand`, `CK.IO.Authentication.IGetLoginSchemesQCommand`, `CK.IO.Authentication.IImpersonateCommand`, `CK.IO.Authentication.ILogoutSessionCommand`, `CK.IO.Authentication.IRefreshSessionCommand`, `CK.IO.Authentication.IStartLoginCommand` |
 
 ## The other root keys
 
