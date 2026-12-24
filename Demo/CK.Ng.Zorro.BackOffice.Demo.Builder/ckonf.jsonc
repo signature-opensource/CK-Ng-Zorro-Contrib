@@ -25,8 +25,8 @@
           "PartyClient": {
             "App": {
               "TypeScript": { "IntegrationMode": "Inline", "ActiveCultures": "fr" }, "NgApp": { "RequestPath": "/", "DevServerPort": 4201 }, "Hosting": true,
-              // The client sends the session commands only (the remote login callback is built by the endpoint).
-              "Cris": { "Frontier": { "Types": [ "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic" ], "ExcludedTypes": [ "CK.IO.Authentication.IRemoteLoginCallbackCommand, CK.IO.Authentication" ] } }
+              // The client sends the session commands only.
+              "Cris": { "Frontier": { "Types": [ "*, CK.IO.Authentication", "*, CK.IO.Authentication.Basic" ] } }
             }
           }
       }
